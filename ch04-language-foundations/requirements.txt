@@ -38,7 +38,7 @@ pydantic-core==2.14.5
     # via pydantic
 python-dateutil==2.8.2
     # via -r requirements.piptools
-requests==2.31.0
+requests==2.32.4
     # via -r requirements.piptools
 six==1.16.0
     # via python-dateutil
