@@ -21,7 +21,7 @@ click==8.1.7
     # via uvicorn
 fastapi==0.105.0
     # via -r requirements.piptools
-h11==0.14.0
+h11==0.16.0
     # via
     #   httpcore
     #   uvicorn
