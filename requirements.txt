@@ -17,7 +17,7 @@ beautifulsoup4==4.12.2
     # via bs4
 bs4==0.0.1
     # via -r requirements.piptools
-certifi==2023.11.17
+certifi==2024.7.4
     # via
     #   httpcore
     #   httpx
