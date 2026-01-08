@@ -21,7 +21,7 @@ charset-normalizer==3.3.2
     # via requests
 colorama==0.4.6
     # via -r requirements.piptools
-h11==0.14.0
+h11==0.16.0
     # via httpcore
 httpcore==1.0.2
     # via httpx
